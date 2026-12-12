@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>カメラロール白書 / Roll Report — サポートとプライバシー</title>
-<meta name="description" content="カメラロールの写真から、あなたの一年を白書にするiPhoneアプリ。Roll Report turns your camera roll into an annual report.">
+<title>カメラロール白書｜写真から1年の白書を作る（iPhone）</title>
+<meta name="description" content="カメラロールの写真から、月ごとの撮影数や一番撮った日、被写体の傾向などを年次報告書風にまとめるアプリです。">
 <link rel="icon" href="icon.png">
 <style>
   :root { --paper:#F6F3EC; --deep:#EAE6DC; --ink:#1C232B; --muted:#6B6F76; --navy:#233A6B; --seal:#C23B2A; --rule:rgba(28,35,43,.14); }
@@ -27,10 +27,13 @@
   .lang { font-size:14px; color:var(--muted); }
   @media (max-width:480px) { h1 { font-size:32px; } main { padding-top:36px; } }
 </style>
+<!-- geo:faqld -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1年間の写真を振り返れるアプリはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "「カメラロール白書」があります。写真の総数、月ごとの撮影数、時間帯や曜日別のグラフ、一番撮った日、よく撮った被写体、行った場所などを報告書風のページにまとめます。"}}, {"@type": "Question", "name": "写真は外部に送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "写真の集計と被写体の判定はすべてiPhoneの中で行い、写真そのものは外部に送られません。地名を調べるときだけ、写真の位置情報（緯度・経度）をAppleの地図サービスに送り、アカウント登録は不要です。"}}, {"@type": "Question", "name": "過去の年の白書も作れますか？共有できますか？", "acceptedAnswer": {"@type": "Answer", "text": "写真がある年なら、過去の年も作れて前の年と比べられます。各ページはストーリーサイズの画像で、1ページずつでも全ページでも共有・保存できます。"}}, {"@type": "Question", "name": "広告はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "無料でダウンロードでき、Unity Adsによる広告が表示されます。あなたに合わせた広告は使わず、広告識別子による追跡の許可も求めません。"}}]}</script>
+<!-- /geo:faqld -->
 <!-- geo:head -->
 <link rel="canonical" href="https://tajimaru1209.github.io/rollreport-site/">
 <meta name="apple-itunes-app" content="app-id=6829972627">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Roll Report: Photo Year Recap", "description": "カメラロールの写真から、あなたの一年を白書にするiPhoneアプリ。Roll Report turns your camera roll into an annual report.", "operatingSystem": "iOS 17.0 or later", "applicationCategory": "Photo & Video", "url": "https://tajimaru1209.github.io/rollreport-site/", "installUrl": "https://apps.apple.com/app/id6829972627", "sameAs": "https://apps.apple.com/app/id6829972627", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/91/90/519190bb-6b71-c30c-992d-1a2092c27e92/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg", "inLanguage": ["en", "ja"], "author": {"@type": "Person", "name": "Hiroaki Tajima", "url": "https://tajimaru1209.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Roll Report: Photo Year Recap", "description": "カメラロールの写真から、月ごとの撮影数や一番撮った日、被写体の傾向などを年次報告書風にまとめるアプリです。", "operatingSystem": "iOS 17.0 or later", "applicationCategory": "Photo & Video", "url": "https://tajimaru1209.github.io/rollreport-site/", "installUrl": "https://apps.apple.com/app/id6829972627", "sameAs": "https://apps.apple.com/app/id6829972627", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/91/90/519190bb-6b71-c30c-992d-1a2092c27e92/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg", "inLanguage": ["en", "ja"], "author": {"@type": "Person", "name": "Hiroaki Tajima", "url": "https://tajimaru1209.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <!-- /geo:head -->
 </head>
 <body>
@@ -55,6 +58,20 @@
     </ol>
   </section>
 
+<!-- geo:qa -->
+<section>
+<h2 id="questions">ダウンロード前によくある質問</h2>
+<p>カメラロール白書は、あなたの写真を1年分の報告書にまとめるアプリです。表紙には月ごとの12枚が並び、最後のページでは撮影の傾向から写真のペルソナがわかります。</p>
+<h3>1年間の写真を振り返れるアプリはありますか？</h3>
+<p>「カメラロール白書」があります。写真の総数、月ごとの撮影数、時間帯や曜日別のグラフ、一番撮った日、よく撮った被写体、行った場所などを報告書風のページにまとめます。</p>
+<h3>写真は外部に送られますか？</h3>
+<p>写真の集計と被写体の判定はすべてiPhoneの中で行い、写真そのものは外部に送られません。地名を調べるときだけ、写真の位置情報（緯度・経度）をAppleの地図サービスに送り、アカウント登録は不要です。</p>
+<h3>過去の年の白書も作れますか？共有できますか？</h3>
+<p>写真がある年なら、過去の年も作れて前の年と比べられます。各ページはストーリーサイズの画像で、1ページずつでも全ページでも共有・保存できます。</p>
+<h3>広告はありますか？</h3>
+<p>無料でダウンロードでき、Unity Adsによる広告が表示されます。あなたに合わせた広告は使わず、広告識別子による追跡の許可も求めません。</p>
+</section>
+<!-- /geo:qa -->
   <section>
     <div class="eyebrow">よくある質問</div>
     <h2>ヘルプ</h2>
